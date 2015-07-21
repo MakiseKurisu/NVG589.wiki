@@ -10,4 +10,5 @@ Enjoy the brick!
 + Downgrade
 + Root Access
 + Startup script
++ Update BusyBox
 + Enable USB Storage Device
