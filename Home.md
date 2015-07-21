@@ -4,6 +4,8 @@ You know what you want when you are here.
 
 Enjoy the brick!
 
+...and if you indeed brick it, it's your fault.
+
 ***
 
 + [Hardware Info](https://github.com/MakiseKurisu/NVG589/wiki/Hardware-Info)
