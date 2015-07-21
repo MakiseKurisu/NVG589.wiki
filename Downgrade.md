@@ -2,6 +2,8 @@
 
 If you ever read the NVG589 Administrator's Handbook V9.1.0 you know there is a built-in telnet service. However in the recent firmware AT&T disabled this feature to prevent us to brick it. The first thing we need to do is to down grade.
 
+Just in case you don't know, this operation will not wipe router's data and you won't lose your internet.
+
 1. Download the firmware from [here](https://github.com/MakiseKurisu/NVG589/raw/master/nbxvu9.1.0h4d38.bin)[1].
 
     WARNING: This firmware is found on the internet and I cannot assure that it's 100% malware free. Use it at your own risk!
