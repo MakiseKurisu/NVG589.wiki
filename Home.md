@@ -14,3 +14,9 @@ Enjoy the brick!
 + [Startup Script](https://github.com/MakiseKurisu/NVG589/wiki/Startup-Script)
 + [Update BusyBox](https://github.com/MakiseKurisu/NVG589/wiki/Update-BusyBox)
 + [Enable USB Storage Device](https://github.com/MakiseKurisu/NVG589/wiki/Enable-USB-Storage-Device)
+
+***
+
+Note:
+
+The guide can also apply to NVG510 and similar routers with some modifications.
