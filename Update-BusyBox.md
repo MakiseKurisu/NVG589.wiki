@@ -12,6 +12,6 @@ In your root shell, run following commands:
 
 3. _./busybox-mips cp ./busybox-mips /bin/busybox_
 
-4. _busybox --install -s_
+4. _busybox --install_
 
 5. _rm ./busybox-mips_
