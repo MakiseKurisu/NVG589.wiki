@@ -8,9 +8,9 @@ In your root shell, run following commands:
 
 1. _wget http://www.busybox.net/downloads/binaries/latest/busybox-mips_
 
-2. _busybox-mips rm /bin/busybox_
+2. _./busybox-mips rm /bin/busybox_
 
-3. _busybox-mips cp ./busybox-mips /bin/busybox_
+3. _./busybox-mips cp ./busybox-mips /bin/busybox_
 
 4. _busybox --install -s_
 
