@@ -6,7 +6,7 @@ If you haven't notice, we just used 5 different Linux utilities: ping, telnetd, 
 
 In your root shell, run following commands:
 
-1. _wget http://www.busybox.net/downloads/binaries/1.21.1/busybox-mips_
+1. _wget http://www.busybox.net/downloads/binaries/latest/busybox-mips_
 
 2. _busybox-mips rm /bin/busybox_
 
