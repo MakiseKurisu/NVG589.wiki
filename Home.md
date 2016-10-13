@@ -14,7 +14,7 @@ Enjoy the brick!
 + [Startup Script](https://github.com/MakiseKurisu/NVG589/wiki/Startup-Script)
 + [Update BusyBox](https://github.com/MakiseKurisu/NVG589/wiki/Update-BusyBox)
 + [Enable USB Storage Device](https://github.com/MakiseKurisu/NVG589/wiki/Enable-USB-Storage-Device)
-+ [Mount rootfs_update partition](https://github.com/MakiseKurisu/NVG589/wiki/Mount-data_update-partition)
++ [Mount rootfs_update partition](https://github.com/MakiseKurisu/NVG589/wiki/Mount-rootfs_update-partition)
 
 ***
 
