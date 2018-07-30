@@ -1,6 +1,6 @@
 # Good Ol' Days
 
-If you ever read the NVG589 Administrator's Handbook V9.1.0 you know there is a built-in telnet service. However in the recent firmware AT&T disabled this feature to prevent us to brick it. The first thing we need to do is to down grade.
+If you ever read the NVG589 Administrator's Handbook V9.1.0 you know there is a built-in telnet service. However in the recent firmware AT&T disabled this feature to prevent us to brick it. The first thing we need to do is to downgrade.
 
 Just in case you don't know, this operation will not wipe router's data and you won't lose your internet.
 
